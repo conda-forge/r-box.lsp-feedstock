@@ -3,7 +3,7 @@
 
 package:
   name: r-box.lsp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6c1c7ed913965e1604751f25a8b62fe56035471fb2f2a929a12dc5bebd187ac7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
